@@ -1,6 +1,6 @@
 import type { Colors } from 'picocolors/types'
 import pc from 'picocolors'
-import { isTTY, symbols } from './consts'
+import { isTTY, symbols } from './consts.js'
 
 type Color = keyof Omit<Colors, 'isColorSupported'>
 

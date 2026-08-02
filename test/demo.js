@@ -1,4 +1,4 @@
-let { createSpinner } = require('../dist')
+import { createSpinner } from '../dist/index'
 
 async function demoNanospinner() {
   // Success demo with color changes

@@ -1,7 +1,7 @@
-let { test } = require('uvu')
-let { is } = require('uvu/assert')
+import { test } from 'uvu'
+import { is } from 'uvu/assert'
 
-let { createSpinner } = require('../dist/index.js')
+import { createSpinner } from '../dist/index.js'
 
 let stdout = { out: '' }
 stdout.write = (symbols) => {
@@ -54,8 +54,8 @@ test(`long message usage`, () => {
 test(`long message literal template`, () => {
   let spinner = createSpinner(
     `
-        Permission to use, copy, modify, and/or distributethis software for anypurpose 
-        with or without fee is hereby granted,provided that the above copyright 
+        Permission to use, copy, modify, and/or distributethis software for anypurpose
+        with or without fee is hereby granted,provided that the above copyright
         notice and this permission notice appear in all copies.
     `,
     { stream: stdout }
