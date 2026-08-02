@@ -54,8 +54,8 @@ test(`long message usage`, () => {
 test(`long message literal template`, () => {
   let spinner = createSpinner(
     `
-        Permission to use, copy, modify, and/or distributethis software for anypurpose
-        with or without fee is hereby granted,provided that the above copyright
+        Permission to use, copy, modify, and/or distributethis software for anypurpose 
+        with or without fee is hereby granted,provided that the above copyright 
         notice and this permission notice appear in all copies.
     `,
     { stream: stdout }
