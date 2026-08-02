@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 
-let { bold, gray } = require('picocolors')
-let { get } = require('https')
+import pc from 'picocolors'
+import { get } from 'https'
+
 
 async function getJSON(url) {
   return new Promise((resolve) => {
@@ -22,7 +23,7 @@ async function benchmark(lib) {
   let size = data.install.bytes
   process.stdout.write(
     lib.padEnd('nanospinner  '.length) +
-      bold(
+      pc.bold(
         Math.round(size / 1024)
           .toString()
           .padStart(4)
@@ -32,7 +33,7 @@ async function benchmark(lib) {
 }
 
 async function start() {
-  process.stdout.write(gray('Data from packagephobia.com\n'))
+  process.stdout.write(pc.gray('Data from packagephobia.com\n'))
   await benchmark('ora')
   await benchmark('nanospinner')
 }
